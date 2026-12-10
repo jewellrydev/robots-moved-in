@@ -1,0 +1,7 @@
+import os
+
+ENTRY = "The robots didn't storm the house; my vacuum named itself Supervisor, my kettle rates my mornings out of ten, and my fridge texts my mother when I buy cake at midnight."
+
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(ENTRY)
